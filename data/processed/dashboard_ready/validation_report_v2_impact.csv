@@ -1,0 +1,16 @@
+﻿check_name,status,details
+impact_overall_file_exists,PASS,File read successfully: data\processed\dashboard_ready\v2_extension_impact_overall.csv; rows=18
+impact_dimensions_file_exists,PASS,File read successfully: data\processed\dashboard_ready\v2_extension_impact_dimensions.csv; rows=72
+impact_latest_file_exists,PASS,File read successfully: data\processed\dashboard_ready\v2_extension_impact_latest_complete_year.csv; rows=3
+overall_required_columns,PASS,Required columns are present.
+overall_latest_year_countries,PASS,"All countries present for 2024: ['Estonia', 'Latvia', 'Lithuania']"
+overall_scores_not_empty,PASS,No missing latest-year scores.
+overall_score_delta_formula,PASS,Score delta formula is correct.
+overall_rank_delta_formula,PASS,Rank delta formula is correct.
+overall_ranks_valid,PASS,Ranks are within 1–3.
+latvia_positive_impact,PASS,Latvia impact is positive: 4.738489
+latest_required_columns,PASS,Required columns are present.
+latest_complete_year,PASS,Latest complete year is 2024.
+dimension_required_columns,PASS,Required columns are present.
+dimension_latest_year_rows,PASS,Rows for 2024: 12.
+dimension_delta_formula,PASS,Dimension delta formula is correct.

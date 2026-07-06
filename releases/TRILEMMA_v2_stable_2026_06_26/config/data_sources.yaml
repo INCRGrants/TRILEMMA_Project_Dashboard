@@ -1,0 +1,40 @@
+data_sources:
+  eurostat:
+    name: Eurostat
+    type: api
+    base_url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
+    enabled: true
+
+  worldbank:
+    name: World Bank Indicators API
+    type: api
+    base_url: https://api.worldbank.org/v2
+    enabled: true
+
+  ember:
+    name: Ember Yearly Electricity Data
+    type: file_or_api
+    enabled: true
+
+  owid:
+    name: Our World in Data Grapher
+    type: api
+    base_url: https://ourworldindata.org/grapher
+    enabled: true
+
+  csb:
+    name: Central Statistical Bureau of Latvia
+    type: api
+    base_url: https://data.stat.gov.lv/api/v1
+    enabled: true
+
+  entsoe:
+    name: ENTSO-E Transparency Platform
+    type: api_token
+    base_url: https://web-api.tp.entsoe.eu/api
+    enabled: false
+
+  wec_issues_monitor:
+    name: WEC Issues Monitor
+    type: manual_file
+    enabled: true

@@ -1,0 +1,5 @@
+﻿country,year,row_count,average_data_quality_score,high_quality_rows,medium_quality_rows,low_quality_rows,missing_quality_rows,manual_review_rows
+Estonia,2024,32,0.946875,32,0,0,0,0
+Latvia,2024,32,0.946875,32,0,0,0,0
+Lithuania,2024,32,0.946875,32,0,0,0,0
+Sweden,2024,32,0.95,32,0,0,0,0

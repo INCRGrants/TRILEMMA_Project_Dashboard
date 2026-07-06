@@ -1,0 +1,2 @@
+python tools\validate_trilemma_raw_run.py --run-dir data\raw\trilemma_raw\20260628_152005
+

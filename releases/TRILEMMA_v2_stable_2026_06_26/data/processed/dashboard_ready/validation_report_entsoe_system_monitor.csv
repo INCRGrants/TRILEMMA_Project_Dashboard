@@ -1,0 +1,48 @@
+﻿check_name,status,details
+price_daily_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_price_daily.csv; rows=6576
+price_monthly_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_price_monthly.csv; rows=216
+price_yearly_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_price_yearly.csv; rows=18
+load_daily_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_load_daily.csv; rows=6576
+load_monthly_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_load_monthly.csv; rows=216
+load_yearly_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_load_yearly.csv; rows=18
+system_metrics_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_system_metrics_yearly.csv; rows=18
+load_duration_file_exists,PASS,File exists and was read: data\processed\dashboard_ready\entsoe_load_duration_curve.csv; rows=1818
+price_yearly_required_columns,PASS,"Required columns present: ['country', 'year', 'observations', 'average_price_eur_mwh', 'median_price_eur_mwh', 'min_price_eur_mwh', 'max_price_eur_mwh', 'p95_price_eur_mwh', 'price_volatility_std', 'negative_price_hours', 'high_price_hours', 'extreme_price_hours', 'baltic_average_price_spread_eur_mwh']"
+price_yearly_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+price_yearly_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+price_yearly_row_count,PASS,Row count is correct: 18
+price_yearly_numeric_completeness,PASS,"No missing values in numeric columns: ['average_price_eur_mwh', 'median_price_eur_mwh', 'min_price_eur_mwh', 'max_price_eur_mwh', 'p95_price_eur_mwh', 'price_volatility_std', 'negative_price_hours', 'high_price_hours', 'extreme_price_hours', 'baltic_average_price_spread_eur_mwh']"
+price_yearly_min_max_order,PASS,min_price <= max_price for all rows.
+load_yearly_required_columns,PASS,"Required columns present: ['country', 'year', 'observations', 'average_load_mw', 'min_load_mw', 'peak_load_mw', 'p95_load_mw', 'load_volatility_std', 'total_energy_mwh', 'total_energy_gwh', 'peak_to_average_ratio', 'load_factor']"
+load_yearly_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+load_yearly_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+load_yearly_row_count,PASS,Row count is correct: 18
+load_yearly_numeric_completeness,PASS,"No missing values in numeric columns: ['average_load_mw', 'min_load_mw', 'peak_load_mw', 'p95_load_mw', 'load_volatility_std', 'total_energy_gwh', 'peak_to_average_ratio', 'load_factor']"
+load_yearly_positive_values,PASS,Load and energy values are positive.
+load_yearly_min_peak_order,PASS,min_load <= peak_load for all rows.
+price_daily_required_columns,PASS,"Required columns present: ['country', 'year', 'month', 'date']"
+price_daily_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+price_daily_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+price_daily_row_count,PASS,Row count is correct: 6576
+load_daily_required_columns,PASS,"Required columns present: ['country', 'year', 'month', 'date']"
+load_daily_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+load_daily_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+load_daily_row_count,PASS,Row count is correct: 6576
+price_monthly_required_columns,PASS,"Required columns present: ['country', 'year', 'month']"
+price_monthly_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+price_monthly_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+price_monthly_row_count,PASS,Row count is correct: 216
+load_monthly_required_columns,PASS,"Required columns present: ['country', 'year', 'month']"
+load_monthly_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+load_monthly_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+load_monthly_row_count,PASS,Row count is correct: 216
+system_metrics_required_columns,PASS,"Required columns present: ['country', 'year', 'average_price_eur_mwh', 'price_volatility_std', 'negative_price_hours', 'high_price_hours', 'extreme_price_hours', 'average_load_mw', 'peak_load_mw', 'total_energy_gwh', 'peak_to_average_ratio', 'load_factor', 'flexibility_gap_proxy']"
+system_metrics_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+system_metrics_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+system_metrics_row_count,PASS,Row count is correct: 18
+system_metrics_numeric_completeness,PASS,"No missing values in numeric columns: ['average_price_eur_mwh', 'price_volatility_std', 'negative_price_hours', 'high_price_hours', 'extreme_price_hours', 'average_load_mw', 'peak_load_mw', 'total_energy_gwh', 'peak_to_average_ratio', 'load_factor', 'flexibility_gap_proxy']"
+load_duration_required_columns,PASS,"Required columns present: ['country', 'year', 'exceedance_pct', 'load_mw']"
+load_duration_countries,PASS,"Countries match expected set: ['Estonia', 'Latvia', 'Lithuania']"
+load_duration_years,PASS,"Years match expected range: [2020, 2021, 2022, 2023, 2024, 2025]"
+load_duration_row_count,PASS,Row count is correct: 1818
+load_duration_points_per_country_year,PASS,Each country-year has 101 load duration points from 0 to 100.

@@ -1,0 +1,46 @@
+﻿check_name,status,details
+country_year_summary_file_exists,PASS,Rows: 18
+latest_complete_year_summary_file_exists,PASS,Rows: 3
+indicator_dashboard_file_exists,PASS,Rows: 192
+dimension_dashboard_file_exists,PASS,Rows: 72
+baltic_vs_sweden_reference_file_exists,PASS,Rows: 192
+methodology_indicator_reference_file_exists,PASS,Rows: 32
+country_year_summary_required_columns,PASS,All required columns present.
+latest_complete_year_summary_required_columns,PASS,All required columns present.
+indicator_dashboard_required_columns,PASS,All required columns present.
+dimension_dashboard_required_columns,PASS,All required columns present.
+baltic_vs_sweden_reference_required_columns,PASS,All required columns present.
+baltic_vs_sweden_reference_available_columns,PASS,"Available columns: ['year', 'indicator_id', 'indicator_name', 'dimension', 'dimension_name', 'direction', 'baltic_average_value', 'baltic_average_score', 'best_baltic_country', 'best_baltic_value', 'best_baltic_score', 'latvia_value', 'latvia_score', 'estonia_value', 'estonia_score', 'lithuania_value', 'lithuania_score', 'sweden_value', 'sweden_status', 'is_latest_complete_year', 'sweden_reference_available']"
+methodology_indicator_reference_required_columns,PASS,All required columns present.
+country_year_summary_duplicates,PASS,No duplicate keys.
+latest_complete_year_summary_duplicates,PASS,No duplicate keys.
+indicator_dashboard_duplicates,PASS,No duplicate keys.
+dimension_dashboard_duplicates,PASS,No duplicate keys.
+baltic_vs_sweden_reference_duplicates,PASS,No duplicate keys.
+methodology_indicator_reference_duplicates,PASS,No duplicate keys.
+country_year_summary_overall_score_range,PASS,Values are within 0–100.
+latest_complete_year_summary_overall_score_range,PASS,Values are within 0–100.
+indicator_dashboard_Latvia_score_range,PASS,Values are within 0–100.
+indicator_dashboard_Estonia_score_range,PASS,Values are within 0–100.
+indicator_dashboard_Lithuania_score_range,PASS,Values are within 0–100.
+indicator_dashboard_baltic_average_score_range,PASS,Values are within 0–100.
+dimension_dashboard_dimension_score_range,PASS,Values are within 0–100.
+latest_complete_year_2024,PASS,Year: [2024]
+latest_summary_all_baltic_countries,PASS,"Countries: ['Estonia', 'Latvia', 'Lithuania']"
+latest_summary_complete_status,PASS,All latest-year Baltic rows complete.
+country_year_baltic_row_count,PASS,Rows: 18
+country_year_2021_2024_complete_status,PASS,
+country_year_2020_2025_partial_status,PASS,Statuses=['partial_indicators']
+indicator_dashboard_row_count,PASS,Rows: 192
+indicator_dashboard_latest_year_32_indicators,PASS,Rows: 32
+indicator_dashboard_Latvia_latest_scores,PASS,Non-empty scores for 2024: 32
+indicator_dashboard_Latvia_latest_values,PASS,Non-empty raw values for 2024: 32
+indicator_dashboard_Latvia_rank_range,PASS,Invalid ranks: 0
+indicator_dashboard_Estonia_latest_scores,PASS,Non-empty scores for 2024: 32
+indicator_dashboard_Estonia_latest_values,PASS,Non-empty raw values for 2024: 32
+indicator_dashboard_Estonia_rank_range,PASS,Invalid ranks: 0
+indicator_dashboard_Lithuania_latest_scores,PASS,Non-empty scores for 2024: 32
+indicator_dashboard_Lithuania_latest_values,PASS,Non-empty raw values for 2024: 32
+indicator_dashboard_Lithuania_rank_range,PASS,Invalid ranks: 0
+dimension_dashboard_row_count,PASS,Rows: 72
+dimension_dashboard_latest_year_rows,PASS,Rows: 12

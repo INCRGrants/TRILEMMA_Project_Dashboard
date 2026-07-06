@@ -1,0 +1,3003 @@
+﻿element_name,text,attributes
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,outOfOrder,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,outOfOrder,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,outOfOrder,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,charging,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,inoperative,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureSiteStatus,,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,outOfOrder,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}
+energyInfrastructureStationStatus,,{}
+refillPointStatus,,{'{http://www.w3.org/2001/XMLSchema-instance}type': 'egi:ElectricChargingPointStatus'}
+status,available,{}

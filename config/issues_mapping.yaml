@@ -1,0 +1,99 @@
+issues_mapping:
+  risk_to_peace:
+    name: Risk to peace
+    linked_dimensions:
+      - A
+      - D
+    interpretation: security_pressure
+
+  supply_chains:
+    name: Supply chains
+    linked_dimensions:
+      - A
+      - C
+    interpretation: resilience_pressure
+
+  infrastructure:
+    name: Infrastructure
+    linked_dimensions:
+      - A
+      - B
+      - C
+    interpretation: action_priority
+
+  transmission_grids:
+    name: Transmission grids
+    linked_dimensions:
+      - A
+      - C
+    interpretation: grid_priority
+
+  demand_management:
+    name: Demand management
+    linked_dimensions:
+      - A
+      - B
+      - C
+    interpretation: flexibility_priority
+
+  stakeholder_coordination:
+    name: Stakeholder coordination
+    linked_dimensions:
+      - D
+    interpretation: governance_pressure
+
+  energy_price_volatility:
+    name: Energy price volatility
+    linked_dimensions:
+      - B
+      - A
+    interpretation: affordability_and_market_risk
+
+  peak_load_pressure:
+    name: Peak load pressure
+    linked_dimensions:
+      - A
+    interpretation: system_stress
+
+  grid_congestion:
+    name: Grid congestion and price divergence
+    linked_dimensions:
+      - A
+      - B
+    interpretation: infrastructure_and_market_integration_pressure
+
+  storage_and_flexibility:
+    name: Storage and flexibility
+    linked_dimensions:
+      - A
+      - C
+    interpretation: flexibility_priority
+
+  public_trust:
+    name: Public trust
+    linked_dimensions:
+      - B
+      - D
+    interpretation: social_acceptance_pressure
+
+  permitting_clean_investment_rules:
+    name: Permitting and clean investment rules
+    linked_dimensions:
+      - A
+      - D
+    interpretation: implementation_bottleneck
+
+  big_data_and_ai:
+    name: Big data and AI
+    linked_dimensions:
+      - A
+      - D
+    interpretation: digital_transition_opportunity_and_risk
+
+  economic_security:
+    name: Economic security
+    linked_dimensions:
+      - A
+      - B
+      - D
+    interpretation: macroeconomic_resilience_pressure

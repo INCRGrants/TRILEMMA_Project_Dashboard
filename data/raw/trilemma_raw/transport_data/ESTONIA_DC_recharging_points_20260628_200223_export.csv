@@ -1,0 +1,8 @@
+﻿"Category","Slow DC recharging point (P < 50kW)","Fast DC recharging point (50kW ≤ P < 150kW)","Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW)","Level 2 - Ultra-fast DC recharging point (P ≥ 350kW)"
+"2020",1,21,1,
+"2021",1,20,1,4
+"2022",2,33,17,4
+"2023",52,94,93,16
+"2024",113,152,193,18
+"2025",270,319,434,38
+"2026",319,345,588,44

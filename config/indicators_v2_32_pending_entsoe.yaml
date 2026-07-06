@@ -1,0 +1,431 @@
+A1b_import_dependence:
+  dimension: A
+  group: Supply Security
+  name: Import dependence
+  description: Share of energy needs covered by net imports.
+  weight: 15
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: percent
+  quality_rule: observed_or_calculated
+
+A1c_electricity_generation_diversity:
+  dimension: A
+  group: Supply Security
+  name: Electricity generation diversity
+  description: Diversity of electricity generation mix.
+  weight: 10
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: ember
+  unit: index
+  quality_rule: calculated
+
+A2a_domestic_generation_to_consumption:
+  dimension: A
+  group: Self-sufficiency
+  name: Domestic electricity generation to consumption
+  description: Ratio of domestic electricity generation to electricity demand.
+  weight: 15
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: ember
+  unit: percent
+  quality_rule: calculated
+
+A2b_interconnection_capacity_to_demand:
+  dimension: A
+  group: Infrastructure
+  name: Interconnection capacity to demand
+  description: Interconnection capacity compared with electricity demand.
+  weight: 12
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: entsoe
+  unit: percent
+  quality_rule: observed_or_manual_public
+
+A2c_storage_capacity_to_demand:
+  dimension: A
+  group: Flexibility
+  name: Energy storage capacity to demand
+  description: Storage capacity compared with electricity demand.
+  weight: 12
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: manual_public
+  unit: percent
+  quality_rule: observed_or_manual_public
+
+A2d_balancing_need_proxy:
+  dimension: A
+  group: System Stability
+  name: Balancing need proxy
+  description: Proxy indicator for system balancing pressure.
+  weight: 12
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: entsoe
+  unit: index
+  quality_rule: calculated
+
+A2e_peak_load_pressure:
+  dimension: A
+  group: System Stability
+  name: Peak load pressure
+  description: Annual peak electricity load divided by annual average electricity load. Higher values indicate stronger peak pressure on the electricity system.
+  weight: 9
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: entsoe
+  unit: ratio
+  quality_rule: calculated
+  data_source_detail: ENTSO-E Transparency Platform, Total load - Day-ahead/Actual, TR 6.1.A&B
+  calculation_method: max(actual_total_load_mw) / mean(actual_total_load_mw)
+
+A2f_grid_congestion_price_spread:
+  dimension: A
+  group: Infrastructure
+  name: Grid congestion price spread proxy
+  description: Mean absolute day-ahead price spread between the country bidding zone and neighbouring or regional bidding zones. Higher values indicate weaker price convergence and possible grid or market constraints.
+  weight: 8
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: entsoe
+  unit: eur_per_mwh
+  quality_rule: calculated
+  data_source_detail: ENTSO-E Transparency Platform, Energy Prices, TR 12.1.D
+  calculation_method: mean(abs(price_country - average(price_peer_zones)))
+
+A2g_demand_side_flexibility_gap:
+  dimension: A
+  group: Flexibility
+  name: Demand-side flexibility gap proxy
+  description: Share of hours where electricity load and electricity price are simultaneously high. Higher values indicate a stronger need for demand-side flexibility and demand response.
+  weight: 7
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: entsoe
+  unit: share
+  quality_rule: calculated
+  data_source_detail: ENTSO-E Transparency Platform, Energy Prices TR 12.1.D and Total load - Day-ahead/Actual TR 6.1.A&B
+  calculation_method: share of hours where load >= annual 90th percentile and day-ahead price >= annual 75th percentile
+
+B1a_residential_electricity_consumption_per_capita:
+  dimension: B
+  group: Access and Use
+  name: Residential electricity consumption per capita
+  description: Household electricity consumption per capita.
+  weight: 9
+  direction: band
+  normalization: band
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: kwh_per_capita
+  quality_rule: calculated
+  hard_min: 500
+  optimal_min: 1500
+  optimal_max: 3500
+  hard_max: 7000
+
+B1b_evs_per_public_charging_point:
+  dimension: B
+  group: Technology Access
+  name: EVs per public charging point
+  description: Ratio between registered EVs and public charging points.
+  weight: 9
+  direction: band
+  normalization: band
+  benchmark: baltics_sweden
+  source: manual_public
+  unit: ratio
+  quality_rule: calculated
+  hard_min: 0
+  optimal_min: 8
+  optimal_max: 11
+  hard_max: 25
+
+B2c_energy_efficiency_target_progress:
+  dimension: B
+  group: Efficiency and Demand
+  name: Energy efficiency target progress
+  description: Progress towards energy efficiency policy targets.
+  weight: 18
+  direction: benefit
+  normalization: minmax
+  benchmark: eu_policy
+  source: eurostat
+  unit: percent
+  quality_rule: calculated
+
+B3a_electricity_price_to_gdp_per_capita:
+  dimension: B
+  group: Affordability
+  name: Electricity price to GDP per capita
+  description: Household electricity price pressure relative to income level.
+  weight: 22
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat_worldbank
+  unit: index
+  quality_rule: calculated
+
+B3b_gas_price_to_gdp_per_capita:
+  dimension: B
+  group: Affordability
+  name: Gas price to GDP per capita
+  description: Household gas price pressure relative to income level.
+  weight: 13
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat_worldbank
+  unit: index
+  quality_rule: calculated
+
+B3d_household_affordability_pressure:
+  dimension: B
+  group: Affordability
+  name: Household affordability pressure
+  description: Composite proxy for household energy affordability pressure.
+  weight: 17
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: index
+  quality_rule: calculated
+
+B3e_energy_price_volatility:
+  dimension: B
+  group: Affordability
+  name: Electricity price volatility
+  description: Coefficient of variation of hourly day-ahead electricity prices. Higher values indicate less predictable electricity costs and stronger affordability pressure from price instability.
+  weight: 12
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: entsoe
+  unit: coefficient_of_variation
+  quality_rule: calculated
+  data_source_detail: ENTSO-E Transparency Platform, Energy Prices, TR 12.1.D
+  calculation_method: std(day_ahead_price_eur_mwh) / mean(day_ahead_price_eur_mwh)
+
+C1a_final_energy_intensity:
+  dimension: C
+  group: Energy Efficiency
+  name: Final energy intensity
+  description: Final energy consumption relative to economic output.
+  weight: 15
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: index
+  quality_rule: calculated
+
+C1c_transmission_distribution_losses:
+  dimension: C
+  group: Energy Efficiency
+  name: Transmission and distribution losses
+  description: Electricity network losses as a share of electricity supply.
+  weight: 10
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: percent
+  quality_rule: calculated
+
+C2a_ghg_emissions_from_energy_trend:
+  dimension: C
+  group: Decarbonisation
+  name: GHG emissions from energy trend
+  description: Trend in greenhouse gas emissions from the energy sector.
+  weight: 15
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: index
+  quality_rule: calculated
+
+C2b_low_carbon_electricity_generation:
+  dimension: C
+  group: Decarbonisation
+  name: Low-carbon electricity generation
+  description: Share of electricity generated from low-carbon sources.
+  weight: 20
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: ember
+  unit: percent
+  quality_rule: calculated
+
+C3a_co2_intensity:
+  dimension: C
+  group: Emissions
+  name: CO2 intensity
+  description: CO2 emissions intensity of electricity generation or energy use.
+  weight: 15
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: ember_owid
+  unit: gco2_per_kwh
+  quality_rule: calculated
+
+C3b_co2_per_capita:
+  dimension: C
+  group: Emissions
+  name: CO2 per capita
+  description: CO2 emissions per capita.
+  weight: 10
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: owid
+  unit: tonnes_per_capita
+  quality_rule: observed_or_calculated
+
+C3f_nox_per_capita:
+  dimension: C
+  group: Air Pollution
+  name: NOx per capita
+  description: Nitrogen oxides emissions per capita.
+  weight: 5
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat_eea
+  unit: kg_per_capita
+  quality_rule: calculated
+
+C3g_so2_per_capita:
+  dimension: C
+  group: Air Pollution
+  name: SO2 per capita
+  description: Sulphur dioxide emissions per capita.
+  weight: 5
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat_eea
+  unit: kg_per_capita
+  quality_rule: calculated
+
+C3h_nh3_per_capita:
+  dimension: C
+  group: Air Pollution
+  name: NH3 per capita
+  description: Ammonia emissions per capita.
+  weight: 5
+  direction: cost
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat_eea
+  unit: kg_per_capita
+  quality_rule: calculated
+
+D1a_gdp_per_capita:
+  dimension: D
+  group: Economic Context
+  name: GDP per capita
+  description: GDP per capita in current or constant prices depending on data source.
+  weight: 25
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: worldbank
+  unit: eur_or_usd_per_capita
+  quality_rule: observed_api
+
+D1b_gdp_growth:
+  dimension: D
+  group: Economic Context
+  name: GDP growth
+  description: Annual GDP growth.
+  weight: 15
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: worldbank
+  unit: percent
+  quality_rule: observed_api
+
+D2a_regulatory_quality:
+  dimension: D
+  group: Governance
+  name: Regulatory quality
+  description: Governance indicator for regulatory quality.
+  weight: 15
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: worldbank_wgi
+  unit: index
+  quality_rule: observed_api
+
+D2b_political_stability:
+  dimension: D
+  group: Governance
+  name: Political stability
+  description: Governance indicator for political stability.
+  weight: 15
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: worldbank_wgi
+  unit: index
+  quality_rule: observed_api
+
+D2c_government_effectiveness:
+  dimension: D
+  group: Governance
+  name: Government effectiveness
+  description: Governance indicator for government effectiveness.
+  weight: 15
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: worldbank_wgi
+  unit: index
+  quality_rule: observed_api
+
+D3a_rd_expenditure_to_gdp:
+  dimension: D
+  group: Innovation Capacity
+  name: R&D expenditure to GDP
+  description: Research and development expenditure as share of GDP.
+  weight: 10
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: percent
+  quality_rule: observed_api
+
+D3b_digital_readiness_proxy:
+  dimension: D
+  group: Digital Capacity
+  name: Digital readiness proxy
+  description: Proxy indicator for digital readiness or ICT capacity.
+  weight: 5
+  direction: benefit
+  normalization: minmax
+  benchmark: baltics_sweden
+  source: eurostat
+  unit: index
+  quality_rule: calculated

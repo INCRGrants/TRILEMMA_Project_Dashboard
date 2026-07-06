@@ -1,0 +1,31 @@
+TRILEMMA v2 calculation pipeline manifest
+=========================================
+Generated at: 2026-06-26T23:01:05
+Project root: C:\Users\rober\PycharmProjects\TRILEMMA_Project
+
+Pipeline steps
+-----------------------------------------
+1. Calculate TRILEMMA v2 32 scores | SUCCESS | 4.15 sec | tools\calculate_trilemma_v2_scores.py
+2. Build dashboard-ready v2 tables | SUCCESS | 0.69 sec | tools\build_dashboard_ready_v2_tables.py
+3. Build methodology reference | SUCCESS | 0.79 sec | tools\build_methodology_reference_v2.py
+4. Calculate v2 extension impact | SUCCESS | 1.15 sec | tools\calculate_v2_extension_impact.py
+5. Validate v2 extension impact | SUCCESS | 0.62 sec | tools\validate_v2_extension_impact.py
+6. Build ENTSO-E system monitor tables | SUCCESS | 2.77 sec | tools\build_entsoe_system_monitor_tables.py
+7. Validate ENTSO-E system monitor | SUCCESS | 0.67 sec | tools\validate_entsoe_system_monitor.py
+8. Validate dashboard-ready v2 tables | SUCCESS | 0.63 sec | tools\validate_dashboard_ready_v2_tables.py
+
+Expected dashboard-ready outputs
+-----------------------------------------
+OK: data\processed\dashboard_ready\v2_extension_impact_overall.csv
+OK: data\processed\dashboard_ready\v2_extension_impact_dimensions.csv
+OK: data\processed\dashboard_ready\v2_extension_impact_latest_complete_year.csv
+OK: data\processed\dashboard_ready\validation_report_v2_impact.csv
+OK: data\processed\dashboard_ready\entsoe_price_daily.csv
+OK: data\processed\dashboard_ready\entsoe_price_monthly.csv
+OK: data\processed\dashboard_ready\entsoe_price_yearly.csv
+OK: data\processed\dashboard_ready\entsoe_load_daily.csv
+OK: data\processed\dashboard_ready\entsoe_load_monthly.csv
+OK: data\processed\dashboard_ready\entsoe_load_yearly.csv
+OK: data\processed\dashboard_ready\entsoe_system_metrics_yearly.csv
+OK: data\processed\dashboard_ready\entsoe_load_duration_curve.csv
+OK: data\processed\dashboard_ready\validation_report_entsoe_system_monitor.csv

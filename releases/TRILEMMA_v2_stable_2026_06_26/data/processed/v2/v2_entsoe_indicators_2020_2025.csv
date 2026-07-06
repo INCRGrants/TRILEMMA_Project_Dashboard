@@ -1,0 +1,25 @@
+﻿country,year,indicator_id,value,source,source_year,is_fallback,fallback_lag_years,calculation_status
+Latvia,2020,A2e_peak_load_pressure,1.454605588400531,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Latvia,2020,A2f_grid_congestion_price_spread,0.39410669551355043,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Latvia,2020,A2g_demand_side_flexibility_gap,0.06126167160100205,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Latvia,2020,B3e_energy_price_volatility,0.613281640176813,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Latvia,2021,A2e_peak_load_pressure,1.4819266594988147,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Latvia,2021,A2f_grid_congestion_price_spread,1.8226353048641244,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Latvia,2021,A2g_demand_side_flexibility_gap,0.05092486869148207,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Latvia,2021,B3e_energy_price_volatility,0.7756882114089081,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Latvia,2022,A2e_peak_load_pressure,1.5506783091111886,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Latvia,2022,A2f_grid_congestion_price_spread,18.171437542817998,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Latvia,2022,A2g_demand_side_flexibility_gap,0.018954099109385704,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Latvia,2022,B3e_energy_price_volatility,0.6729107337586262,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Latvia,2023,A2e_peak_load_pressure,1.5113332086650102,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Latvia,2023,A2f_grid_congestion_price_spread,2.0472739209865267,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Latvia,2023,A2g_demand_side_flexibility_gap,0.06633934688284997,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Latvia,2023,B3e_energy_price_volatility,0.5808440303077037,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Latvia,2024,A2e_peak_load_pressure,1.564234982670374,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Latvia,2024,A2f_grid_congestion_price_spread,1.1950324527442495,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Latvia,2024,A2g_demand_side_flexibility_gap,0.051696652243224776,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Latvia,2024,B3e_energy_price_volatility,0.8207742019119474,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Latvia,2025,A2e_peak_load_pressure,1.4693147956329053,ENTSO-E Transparency Platform,2025,False,0,calculated_api
+Latvia,2025,A2f_grid_congestion_price_spread,3.735744139361419,ENTSO-E Transparency Platform,2025,False,0,calculated_api
+Latvia,2025,A2g_demand_side_flexibility_gap,0.06701678273775545,ENTSO-E Transparency Platform,2025,False,0,calculated_api
+Latvia,2025,B3e_energy_price_volatility,0.8525420347914997,ENTSO-E Transparency Platform,2025,False,0,calculated_api

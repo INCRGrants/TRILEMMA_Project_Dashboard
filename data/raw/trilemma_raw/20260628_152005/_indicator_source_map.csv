@@ -1,0 +1,33 @@
+﻿indicator_id,source,raw_group
+A1b_import_dependence,eurostat,eurostat:nrg_ind_id
+A1c_electricity_generation_diversity,ember,ember:electricity-generation/yearly
+A2a_domestic_generation_to_consumption,ember,ember:generation+demand
+A2b_interconnection_capacity_to_demand,manual_public_entsoe,manual_public:interconnection_capacity + entsoe:A65_load
+A2c_storage_capacity_to_demand,manual_public,manual_public
+A2d_balancing_need_proxy,entsoe,entsoe:A65_load + entsoe:A44_price
+A2e_peak_load_pressure,entsoe,entsoe:A65_load
+A2f_grid_congestion_price_spread,entsoe,entsoe:A44_price
+A2g_demand_side_flexibility_gap,entsoe,entsoe:A65_load + entsoe:A44_price
+B1a_residential_electricity_consumption_per_capita,eurostat,eurostat:nrg_d_hhq + population
+B1b_evs_per_public_charging_point,manual_public,manual_public
+B2c_energy_efficiency_target_progress,eurostat,eurostat:nrg_ind_eff
+B3a_electricity_price_to_gdp_per_capita,eurostat_worldbank,eurostat:nrg_pc_204 + worldbank:GDP
+B3b_gas_price_to_gdp_per_capita,eurostat_worldbank,eurostat:nrg_pc_202 + worldbank:GDP
+B3d_household_affordability_pressure,eurostat,eurostat:nrg_pc_204+nrg_pc_202+nrg_d_hhq
+B3e_energy_price_volatility,entsoe,entsoe:A44_price
+C1a_final_energy_intensity,eurostat,eurostat:nrg_ind_ei
+C1c_transmission_distribution_losses,eurostat,eurostat:nrg_bal_c; optional worldbank:EG.ELC.LOSS.ZS
+C2a_ghg_emissions_from_energy_trend,eurostat,eurostat:env_air_gge
+C2b_low_carbon_electricity_generation,ember,ember:electricity-generation/yearly
+C3a_co2_intensity,ember_owid,ember:carbon-intensity/yearly + owid_energy
+C3b_co2_per_capita,owid,owid_co2
+C3f_nox_per_capita,eurostat_eea,eurostat:env_air_emis + population
+C3g_so2_per_capita,eurostat_eea,eurostat:env_air_emis + population
+C3h_nh3_per_capita,eurostat_eea,eurostat:env_air_emis + population
+D1a_gdp_per_capita,worldbank,worldbank:NY.GDP.PCAP.CD
+D1b_gdp_growth,worldbank,worldbank:NY.GDP.MKTP.KD.ZG
+D2a_regulatory_quality,worldbank_wgi,worldbank:WGI RQ.EST
+D2b_political_stability,worldbank_wgi,worldbank:WGI PV.EST
+D2c_government_effectiveness,worldbank_wgi,worldbank:WGI GE.EST
+D3a_rd_expenditure_to_gdp,eurostat,eurostat:rd_e_gerdtot; optional worldbank:GB.XPD.RSDV.GD.ZS
+D3b_digital_readiness_proxy,eurostat,eurostat:isoc_ci_in_h or isoc_sk_dskl_i21

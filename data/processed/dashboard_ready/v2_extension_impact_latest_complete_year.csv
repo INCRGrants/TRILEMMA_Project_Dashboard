@@ -1,0 +1,4 @@
+﻿country,year,baseline_28_overall_score,baseline_28_available_dimension_count,baseline_28_expected_dimension_count,baseline_28_available_dimension_weight,baseline_28_expected_dimension_weight,baseline_28_dimension_coverage_pct,baseline_28_rank,full_v2_32_overall_score,full_v2_32_rank,full_v2_32_score_status,full_v2_32_indicator_coverage_pct,score_delta_v2_32_minus_baseline_28,rank_delta_v2_32_minus_baseline_28
+Lithuania,2024,62.768651697105696,4,4,100.0,100.0,100.0,1,64.42270244259309,1,complete,100.0,1.654050745487396,0.0
+Latvia,2024,48.64708555914996,4,4,100.0,100.0,100.0,3,53.38557453153511,2,complete,100.0,4.738488972385156,-1.0
+Estonia,2024,50.17533887491592,4,4,100.0,100.0,100.0,2,46.08986267942734,3,complete,100.0,-4.085476195488582,1.0

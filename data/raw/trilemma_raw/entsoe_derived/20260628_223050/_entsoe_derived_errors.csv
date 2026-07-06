@@ -1,0 +1,3 @@
+﻿source,dataset,zone,year,file_path,error,note
+entsoe,A44_day_ahead_prices,Latvia,2020,data\raw\trilemma_raw\entsoe_derived\20260628_223050\entsoe_a44_day_ahead_prices\A44_price_Latvia_2020.xml,NO_USABLE_TIMESERIES,"syntax error: line 1, column 0"
+entsoe,A44_day_ahead_prices,Lithuania,2020,data\raw\trilemma_raw\entsoe_derived\20260628_223050\entsoe_a44_day_ahead_prices\A44_price_Lithuania_2020.xml,NO_USABLE_TIMESERIES,"syntax error: line 1, column 0"

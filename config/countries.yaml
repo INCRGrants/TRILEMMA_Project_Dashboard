@@ -1,0 +1,36 @@
+countries:
+  Latvia:
+    iso2: LV
+    iso3: LVA
+    eurostat_code: LV
+    worldbank_code: LVA
+    ember_area: Latvia
+    owid_code: LVA
+    group: baltics
+
+  Lithuania:
+    iso2: LT
+    iso3: LTU
+    eurostat_code: LT
+    worldbank_code: LTU
+    ember_area: Lithuania
+    owid_code: LTU
+    group: baltics
+
+  Estonia:
+    iso2: EE
+    iso3: EST
+    eurostat_code: EE
+    worldbank_code: EST
+    ember_area: Estonia
+    owid_code: EST
+    group: baltics
+
+  Sweden:
+    iso2: SE
+    iso3: SWE
+    eurostat_code: SE
+    worldbank_code: SWE
+    ember_area: Sweden
+    owid_code: SWE
+    group: nordic_reference

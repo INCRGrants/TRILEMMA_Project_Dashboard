@@ -1,0 +1,25 @@
+﻿country,year,indicator_id,value,source,source_year,is_fallback,fallback_lag_years,calculation_status
+Lithuania,2020,A2e_peak_load_pressure,1.4355937886527939,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Lithuania,2020,A2f_grid_congestion_price_spread,0.4821857207925302,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Lithuania,2020,A2g_demand_side_flexibility_gap,0.0654748348895468,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Lithuania,2020,B3e_energy_price_volatility,0.6143826581538647,ENTSO-E Transparency Platform,2020,False,0,calculated_api
+Lithuania,2021,A2e_peak_load_pressure,1.5718470290601059,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Lithuania,2021,A2f_grid_congestion_price_spread,2.7039329755651975,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Lithuania,2021,A2g_demand_side_flexibility_gap,0.059260105046814344,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Lithuania,2021,B3e_energy_price_volatility,0.7766895831791097,ENTSO-E Transparency Platform,2021,False,0,calculated_api
+Lithuania,2022,A2e_peak_load_pressure,1.6069836908090585,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Lithuania,2022,A2f_grid_congestion_price_spread,20.37254395980818,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Lithuania,2022,A2g_demand_side_flexibility_gap,0.027974423384334323,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Lithuania,2022,B3e_energy_price_volatility,0.6713201014352619,ENTSO-E Transparency Platform,2022,False,0,calculated_api
+Lithuania,2023,A2e_peak_load_pressure,1.5681214777592385,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Lithuania,2023,A2f_grid_congestion_price_spread,2.3342127197990408,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Lithuania,2023,A2g_demand_side_flexibility_gap,0.07124914364010047,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Lithuania,2023,B3e_energy_price_volatility,0.5808651224886721,ENTSO-E Transparency Platform,2023,False,0,calculated_api
+Lithuania,2024,A2e_peak_load_pressure,1.6496491189727307,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Lithuania,2024,A2f_grid_congestion_price_spread,1.279927123662036,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Lithuania,2024,A2g_demand_side_flexibility_gap,0.059553632429970395,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Lithuania,2024,B3e_energy_price_volatility,0.8219713922067254,ENTSO-E Transparency Platform,2024,False,0,calculated_api
+Lithuania,2025,A2e_peak_load_pressure,1.5931204138941841,ENTSO-E Transparency Platform,2025,False,0,calculated_api
+Lithuania,2025,A2f_grid_congestion_price_spread,4.07019427636336,ENTSO-E Transparency Platform,2025,False,0,calculated_api
+Lithuania,2025,A2g_demand_side_flexibility_gap,0.0713551775316817,ENTSO-E Transparency Platform,2025,False,0,calculated_api
+Lithuania,2025,B3e_energy_price_volatility,0.8593926875820396,ENTSO-E Transparency Platform,2025,False,0,calculated_api

@@ -1,0 +1,5 @@
+﻿country,year,indicator_id,value,source,source_year,is_fallback,fallback_lag_years,calculation_status
+Latvia,2025,B3e_energy_price_volatility,0.43373372416104905,ENTSO-E Transparency Platform sample CSV,2025,False,0,sample_test_only
+Latvia,2025,A2e_peak_load_pressure,1.1919336910866403,ENTSO-E Transparency Platform sample CSV,2025,False,0,sample_test_only
+Latvia,2025,A2f_grid_congestion_price_spread,0.0,ENTSO-E Transparency Platform sample CSV,2025,False,0,sample_test_only
+Latvia,2025,A2g_demand_side_flexibility_gap,0.125,ENTSO-E Transparency Platform sample CSV,2025,False,0,sample_test_only

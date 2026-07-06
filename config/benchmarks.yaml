@@ -1,0 +1,20 @@
+benchmarks:
+  baltics:
+    name: Baltics only
+    countries:
+      - Latvia
+      - Lithuania
+      - Estonia
+
+  baltics_sweden:
+    name: Baltics + Sweden
+    countries:
+      - Latvia
+      - Lithuania
+      - Estonia
+      - Sweden
+
+  eu_policy:
+    name: EU or policy target benchmark
+    countries: []
+    use_policy_targets: true

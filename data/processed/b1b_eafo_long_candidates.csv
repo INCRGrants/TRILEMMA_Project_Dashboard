@@ -1,0 +1,971 @@
+﻿country,kind,priority,source_file,year,label,value
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2020,Category,2020.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2020,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",33.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2021,Category,2021.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2021,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",42.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2021,"Fast AC recharging point, triple-phase (P > 22kW)",7.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2022,Category,2022.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2022,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",91.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2022,"Fast AC recharging point, triple-phase (P > 22kW)",1.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2023,Category,2023.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2023,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",339.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2024,Category,2024.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2024,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",566.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2024,"Fast AC recharging point, triple-phase (P > 22kW)",9.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2025,36.0 | Category,2025.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2025,"36.0 | Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",867.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2025,"36.0 | Fast AC recharging point, triple-phase (P > 22kW)",12.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2026,36.0 | Category,2026.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2026,"36.0 | Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",930.0
+Estonia,charging_ac,20,ESTONIA_AC_recharging_points_20260628_200210_export.csv,2026,"36.0 | Fast AC recharging point, triple-phase (P > 22kW)",12.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2008,Category,2008.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2009,Category,2009.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2010,Category,2010.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2011,Category,2011.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2012,Category,2012.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2013,Category,2013.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2013,BEV,7.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2013,CNG,48.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2014,Category,2014.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2014,BEV,14.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2014,CNG,61.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2015,Category,2015.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2015,BEV,16.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2015,CNG,87.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2016,Category,2016.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2016,BEV,29.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2016,CNG,86.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2017,Category,2017.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2017,BEV,30.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2017,CNG,170.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2018,Category,2018.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2018,BEV,31.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2018,CNG,220.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2019,Category,2019.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2019,BEV,31.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2019,CNG,270.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2020,Category,2020.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2020,BEV,33.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2020,CNG,350.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2021,Category,2021.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2021,BEV,33.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2021,CNG,350.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2022,Category,2022.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2022,BEV,35.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2022,LPG,11.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2022,CNG,350.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2023,Category,2023.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2023,BEV,152.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2023,CNG,315.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2024,Category,2024.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2024,BEV,244.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2024,CNG,280.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2025,34.0 | 1.0 | Category,2025.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2025,34.0 | 1.0 | BEV,446.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2025,34.0 | 1.0 | LPG,1143.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2025,34.0 | 1.0 | CNG,356.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2026,41.0 | 1.0 | Category,2026.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2026,41.0 | 1.0 | BEV,484.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2026,41.0 | 1.0 | LPG,1150.0
+Estonia,fleet,10,ESTONIA_AF_Fleet_20260628_195844_export.csv,2026,41.0 | 1.0 | CNG,345.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2008,Category,2008.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2009,Category,2009.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2010,Category,2010.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2011,Category,2011.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2012,Category,2012.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2013,Category,2013.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2014,Category,2014.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2015,Category,2015.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2016,Category,2016.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2017,Category,2017.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2017,Light electric vehicles,2.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2018,Category,2018.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2018,Light electric vehicles,60.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2019,Category,2019.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2019,Light electric vehicles,64.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2020,Category,2020.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2020,Light electric vehicles,64.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2021,Category,2021.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2021,Light electric vehicles,64.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2022,Category,2022.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2022,Light electric vehicles,64.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2023,Category,2023.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2023,Light electric vehicles,144.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2024,Category,2024.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2024,Light electric vehicles,364.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2025,Category,2025.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2025,Light electric vehicles,836.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2026,Category,2026.0
+Estonia,fleet,30,ESTONIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_200101_export.csv,2026,Light electric vehicles,857.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2008,Category,2008.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2009,Category,2009.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2009,LPG,2000.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2010,Category,2010.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2010,LPG,2000.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2011,Category,2011.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2011,BEV,56.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2011,LPG,2500.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2012,Category,2012.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2012,BEV,600.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2012,PHEV,5.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2012,LPG,3000.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2012,CNG,117.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2013,Category,2013.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2013,BEV,708.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2013,PHEV,10.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2013,LPG,3500.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2013,CNG,532.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2014,Category,2014.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2014,BEV,1067.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2014,PHEV,36.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2014,LPG,4000.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2014,CNG,1067.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2015,Category,2015.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2015,BEV,1099.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2015,PHEV,48.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2015,LPG,5000.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2015,CNG,1116.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2016,Category,2016.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2016,BEV,1130.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2016,PHEV,55.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2016,LPG,5840.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2016,CNG,1156.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2017,Category,2017.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2017,BEV,1154.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2017,PHEV,80.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2017,LPG,6000.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2017,CNG,1191.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2018,Category,2018.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2018,BEV,1258.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2018,PHEV,119.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2018,LPG,6160.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2018,CNG,1254.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2019,Category,2019.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2019,BEV,1466.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2019,PHEV,147.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2019,LPG,6200.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2019,CNG,1382.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2020,Category,2020.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2020,BEV,1769.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2020,PHEV,256.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2020,LPG,6210.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2020,CNG,1773.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2021,Category,2021.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2021,BEV,2260.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2021,PHEV,420.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2021,H2,1.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2021,LPG,6212.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2021,CNG,2456.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2022,Category,2022.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2022,BEV,2989.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2022,PHEV,644.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2022,H2,2.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2022,LPG,6213.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2022,CNG,3461.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2023,Category,2023.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2023,BEV,4423.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2023,PHEV,1173.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2023,H2,2.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2023,LPG,6201.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2023,CNG,5796.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2024,Category,2024.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2024,BEV,5743.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2024,PHEV,2099.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2024,H2,2.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2024,LPG,6145.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2024,CNG,6605.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2025,1.0 | Category,2025.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2025,1.0 | BEV,10084.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2025,1.0 | PHEV,8021.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2025,1.0 | H2,41.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2025,1.0 | LPG,9927.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2025,1.0 | CNG,4438.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2026,1.0 | Category,2026.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2026,1.0 | BEV,10647.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2026,1.0 | PHEV,8719.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2026,1.0 | H2,44.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2026,1.0 | LPG,10025.0
+Estonia,fleet,20,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,2026,1.0 | CNG,4409.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2020,Category,2020.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2020,Slow DC recharging point (P < 50kW),1.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2020,Fast DC recharging point (50kW ≤ P < 150kW),21.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2020,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),1.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2021,Category,2021.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2021,Slow DC recharging point (P < 50kW),1.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2021,Fast DC recharging point (50kW ≤ P < 150kW),20.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2021,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),1.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2021,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),4.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2022,Category,2022.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2022,Slow DC recharging point (P < 50kW),2.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2022,Fast DC recharging point (50kW ≤ P < 150kW),33.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2022,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),17.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2022,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),4.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2023,Category,2023.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2023,Slow DC recharging point (P < 50kW),52.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2023,Fast DC recharging point (50kW ≤ P < 150kW),94.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2023,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),93.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2023,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),16.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2024,Category,2024.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2024,Slow DC recharging point (P < 50kW),113.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2024,Fast DC recharging point (50kW ≤ P < 150kW),152.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2024,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),193.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2024,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),18.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2025,Category,2025.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2025,Slow DC recharging point (P < 50kW),270.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2025,Fast DC recharging point (50kW ≤ P < 150kW),319.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2025,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),434.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2025,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),38.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2026,Category,2026.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2026,Slow DC recharging point (P < 50kW),319.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2026,Fast DC recharging point (50kW ≤ P < 150kW),345.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2026,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),588.0
+Estonia,charging_dc,20,ESTONIA_DC_recharging_points_20260628_200223_export.csv,2026,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),44.0
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,AC,13.04
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,DC,-91.01
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,AC,11.54
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,DC,18.75
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,AC,13.79
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,DC,21.05
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,AC,0.0
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2020,DC,0.0
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,AC,3.03
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,DC,0.0
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,AC,-29.41
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,DC,-34.78
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,AC,50.0
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,DC,86.67
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,AC,36.11
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2021,DC,-10.71
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,AC,-44.9
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,DC,104.0
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,AC,103.7
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,DC,9.8
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,AC,23.64
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,DC,-8.93
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,AC,33.82
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2022,DC,9.8
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,AC,-2.2
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,DC,14.29
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,AC,26.97
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,DC,1.56
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,AC,-3.54
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,DC,7.69
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,AC,211.01
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2023,DC,264.29
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,AC,-11.5
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,DC,1.96
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,AC,54.67
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,DC,46.15
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,AC,11.42
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,DC,3.68
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,AC,11.22
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2024,DC,20.81
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2025,AC,16.0
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2025,DC,17.86
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2025,AC,16.79
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2025,DC,42.25
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2025,AC,12.32
+Estonia,charging_total,10,ESTONIA_Growth_of_recharging_points_2020-_20260628_200158_export.csv,2025,DC,12.53
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,AC,26.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,DC,16.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,AC,29.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,DC,19.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,AC,33.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,DC,23.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,AC,33.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2020,DC,23.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,AC,34.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,DC,23.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,AC,24.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,DC,15.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,AC,36.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,DC,28.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,AC,49.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2021,DC,25.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,AC,27.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,DC,51.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,AC,55.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,DC,56.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,AC,68.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,DC,51.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,AC,91.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2022,DC,56.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,AC,89.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,DC,64.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,AC,113.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,DC,65.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,AC,109.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,DC,70.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,AC,339.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2023,DC,255.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,AC,300.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,DC,260.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,AC,464.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,DC,380.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,AC,517.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,DC,394.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,AC,575.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2024,DC,476.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,AC,667.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,DC,561.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,AC,779.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,DC,798.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,AC,875.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,DC,898.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,AC,915.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2025,DC,1061.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2026,AC,949.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2026,DC,1159.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2026,AC,978.0
+Estonia,charging_total,10,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,2026,DC,1296.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2020,Category,2020.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2020,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",33.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2020,"Fast AC recharging point, triple-phase (P > 22kW)",112.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2021,Category,2021.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2021,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",62.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2021,"Fast AC recharging point, triple-phase (P > 22kW)",142.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2022,Category,2022.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2022,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",185.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2022,"Fast AC recharging point, triple-phase (P > 22kW)",142.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2023,Category,2023.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2023,"Slow AC recharging point, single-phase (P < 7.4kW)",1.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2023,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",293.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2023,"Fast AC recharging point, triple-phase (P > 22kW)",2.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2024,Category,2024.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2024,"Slow AC recharging point, single-phase (P < 7.4kW)",2.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2024,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",532.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2024,"Fast AC recharging point, triple-phase (P > 22kW)",142.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2025,Category,2025.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2025,"Slow AC recharging point, single-phase (P < 7.4kW)",2.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2025,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",746.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2025,"Fast AC recharging point, triple-phase (P > 22kW)",135.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2026,Category,2026.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2026,"Slow AC recharging point, single-phase (P < 7.4kW)",2.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2026,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",798.0
+Latvia,charging_ac,20,LATVIA_AC_recharging_points_20260628_190440_export.csv,2026,"Fast AC recharging point, triple-phase (P > 22kW)",133.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2008,Category,2008.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2009,Category,2009.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2010,Category,2010.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2011,Category,2011.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2011,BEV,2.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2012,Category,2012.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2012,BEV,2.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2013,Category,2013.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2013,BEV,2.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2014,Category,2014.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2014,BEV,6.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2015,Category,2015.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2015,BEV,7.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2015,LPG,1760.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2016,Category,2016.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2016,BEV,11.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2016,LPG,1246.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2016,CNG,2.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2017,Category,2017.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2017,BEV,12.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2017,LPG,1190.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2017,CNG,6.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2018,Category,2018.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2018,BEV,12.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2018,LPG,1103.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2018,CNG,8.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2019,Category,2019.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2019,BEV,14.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2019,LPG,1050.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2019,CNG,10.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2020,Category,2020.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2020,BEV,35.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2020,LPG,1000.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2020,CNG,12.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2021,Category,2021.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2021,BEV,68.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2021,PHEV,1.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2021,LPG,1000.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2021,CNG,12.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2022,Category,2022.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2022,BEV,109.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2022,PHEV,1.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2022,LPG,1000.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2022,CNG,12.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2023,Category,2023.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2023,BEV,151.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2023,PHEV,1.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2023,LPG,997.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2023,CNG,12.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2024,Category,2024.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2024,BEV,274.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2024,PHEV,1.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2024,LPG,821.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2024,CNG,11.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2025,Category,2025.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2025,BEV,410.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2025,PHEV,28.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2025,LPG,881.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2025,CNG,10.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2026,0.0 | 0.0 | Category,2026.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2026,0.0 | 0.0 | BEV,438.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2026,0.0 | 0.0 | PHEV,35.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2026,0.0 | 0.0 | LPG,881.0
+Latvia,fleet,10,LATVIA_AF_Fleet_20260628_190105_export.csv,2026,0.0 | 0.0 | CNG,10.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2008,Category,2008.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2008,LPG,19000.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2008,CNG,50.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2009,Category,2009.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2009,LPG,19000.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2009,CNG,50.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2010,Category,2010.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2010,LPG,21000.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2010,CNG,50.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2011,Category,2011.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2011,LPG,29378.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2012,Category,2012.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2012,BEV,10.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2012,LPG,40223.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2012,CNG,18.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2013,Category,2013.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2013,BEV,15.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2013,PHEV,6.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2013,LPG,48368.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2013,CNG,29.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2014,Category,2014.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2014,BEV,188.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2014,PHEV,9.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2014,LPG,56368.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2014,CNG,30.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2015,Category,2015.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2015,BEV,211.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2015,PHEV,23.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2015,LPG,52383.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2015,CNG,29.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2016,Category,2016.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2016,BEV,241.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2016,PHEV,26.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2016,LPG,52379.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2016,CNG,81.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2017,Category,2017.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2017,BEV,312.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2017,PHEV,49.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2017,LPG,52043.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2017,CNG,146.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2018,Category,2018.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2018,BEV,442.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2018,PHEV,89.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2018,LPG,50611.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2018,CNG,151.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2019,Category,2019.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2019,BEV,658.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2019,PHEV,124.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2019,LPG,49213.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2019,CNG,166.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2020,Category,2020.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2020,BEV,1205.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2020,PHEV,196.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2020,LPG,47842.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2020,CNG,200.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2021,Category,2021.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2021,BEV,2106.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2021,PHEV,338.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2021,LPG,47940.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2021,CNG,219.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2022,Category,2022.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2022,BEV,3832.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2022,PHEV,568.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2022,LPG,48038.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2022,CNG,238.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2023,Category,2023.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2023,BEV,6369.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2023,PHEV,856.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2023,LPG,48136.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2023,CNG,257.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2024,Category,2024.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2024,BEV,9410.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2024,PHEV,1390.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2024,LPG,44532.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2024,CNG,843.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2025,Category,2025.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2025,BEV,11025.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2025,PHEV,4022.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2025,LPG,43256.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2025,CNG,850.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2026,0.0 | 0.0 | Category,2026.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2026,0.0 | 0.0 | BEV,11348.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2026,0.0 | 0.0 | PHEV,4509.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2026,0.0 | 0.0 | LPG,43256.0
+Latvia,fleet,20,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,2026,0.0 | 0.0 | CNG,850.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2020,Category,2020.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2020,Slow DC recharging point (P < 50kW),2.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2020,Fast DC recharging point (50kW ≤ P < 150kW),118.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2020,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),1.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2021,Category,2021.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2021,Slow DC recharging point (P < 50kW),4.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2021,Fast DC recharging point (50kW ≤ P < 150kW),148.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2021,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),1.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2021,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2022,Category,2022.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2022,Slow DC recharging point (P < 50kW),14.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2022,Fast DC recharging point (50kW ≤ P < 150kW),148.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2022,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),15.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2022,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2023,Category,2023.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2023,Slow DC recharging point (P < 50kW),19.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2023,Fast DC recharging point (50kW ≤ P < 150kW),164.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2023,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),50.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2023,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),6.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2024,Category,2024.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2024,Slow DC recharging point (P < 50kW),58.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2024,Fast DC recharging point (50kW ≤ P < 150kW),218.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2024,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),199.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2024,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),6.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2025,Category,2025.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2025,Slow DC recharging point (P < 50kW),128.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2025,Fast DC recharging point (50kW ≤ P < 150kW),299.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2025,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),730.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2025,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),11.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2026,Category,2026.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2026,Slow DC recharging point (P < 50kW),135.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2026,Fast DC recharging point (50kW ≤ P < 150kW),361.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2026,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),818.0
+Latvia,charging_dc,20,LATVIA_DC_recharging_points_20260628_190517_export.csv,2026,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),21.0
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,AC,5.41
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,DC,-3.95
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,AC,-1.28
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,DC,1.37
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,AC,22.08
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,DC,10.81
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,AC,54.26
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2020,DC,47.56
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,AC,6.9
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,DC,0.0
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,AC,8.39
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,DC,1.65
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,AC,2.98
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,DC,0.81
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,AC,17.92
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2021,DC,25.0
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,AC,21.08
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,DC,0.65
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,AC,14.17
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,DC,3.85
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,AC,3.55
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,DC,5.56
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,AC,11.99
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2022,DC,4.68
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,AC,2.75
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,DC,3.91
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,AC,2.08
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,DC,1.61
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,AC,-28.28
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,DC,5.82
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,AC,19.92
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2023,DC,19.5
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,AC,55.25
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,DC,0.42
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,AC,21.4
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,DC,33.33
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,AC,12.41
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,DC,23.44
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,AC,8.16
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2024,DC,21.77
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2025,AC,4.14
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2025,DC,18.3
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2025,AC,8.24
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2025,DC,17.4
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2025,AC,10.24
+Latvia,charging_total,10,LATVIA_Growth_of_recharging_points_2020-_20260628_190404_export.csv,2025,DC,21.26
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,AC,78.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,DC,73.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,AC,77.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,DC,74.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,AC,94.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,DC,82.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,AC,145.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2020,DC,121.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,AC,155.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,DC,121.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,AC,168.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,DC,123.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,AC,173.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,DC,124.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,AC,204.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2021,DC,155.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,AC,247.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,DC,156.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,AC,282.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,DC,162.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,AC,292.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,DC,171.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,AC,327.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2022,DC,179.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,AC,336.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,DC,186.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,AC,343.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,DC,189.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,AC,246.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,DC,200.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,AC,295.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2023,DC,239.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,AC,458.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,DC,240.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,AC,556.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,DC,320.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,AC,625.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,DC,395.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,AC,676.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2024,DC,481.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,AC,704.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,DC,569.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,AC,762.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,DC,668.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,AC,840.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,DC,810.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,AC,883.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2025,DC,1168.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2026,AC,947.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2026,DC,1305.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2026,AC,933.0
+Latvia,charging_total,10,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,2026,DC,1335.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2020,Category,2020.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2020,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",24.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2020,"Fast AC recharging point, triple-phase (P > 22kW)",46.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2021,Category,2021.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2021,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",25.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2021,"Fast AC recharging point, triple-phase (P > 22kW)",46.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2022,Category,2022.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2022,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",326.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2022,"Fast AC recharging point, triple-phase (P > 22kW)",45.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2023,Category,2023.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2023,"Slow AC recharging point, single-phase (P < 7.4kW)",14.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2023,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",908.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2023,"Fast AC recharging point, triple-phase (P > 22kW)",117.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2024,Category,2024.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2024,"Slow AC recharging point, single-phase (P < 7.4kW)",13.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2024,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",1567.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2024,"Fast AC recharging point, triple-phase (P > 22kW)",127.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2025,Category,2025.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2025,"Slow AC recharging point, single-phase (P < 7.4kW)",435.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2025,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2195.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2025,"Fast AC recharging point, triple-phase (P > 22kW)",114.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2026,Category,2026.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2026,"Slow AC recharging point, single-phase (P < 7.4kW)",458.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2026,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",3919.0
+Lithuania,charging_ac,20,LITHUANIA_AC_recharging_points_20260628_193135_export.csv,2026,"Fast AC recharging point, triple-phase (P > 22kW)",118.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2008,Category,2008.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2009,Category,2009.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2010,Category,2010.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2011,Category,2011.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2012,Category,2012.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2013,Category,2013.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2014,Category,2014.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2015,Category,2015.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2015,BEV,5.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2016,Category,2016.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2016,BEV,7.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2016,LPG,576.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2016,CNG,1.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2017,Category,2017.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2017,BEV,8.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2017,LPG,536.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2017,CNG,2.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2018,Category,2018.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2018,BEV,14.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2018,LPG,503.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2018,CNG,3.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2019,Category,2019.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2019,BEV,21.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2019,CNG,3.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2020,Category,2020.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2020,BEV,52.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2020,PHEV,3.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2020,CNG,3.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2021,Category,2021.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2021,BEV,204.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2021,PHEV,4.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2021,CNG,3.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2022,Category,2022.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2022,BEV,215.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2022,PHEV,7.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2022,LPG,610.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2022,CNG,14.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2022,LNG,1.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2023,Category,2023.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2023,BEV,413.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2023,PHEV,5.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2023,LPG,622.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2023,CNG,17.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2023,LNG,1.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2024,Category,2024.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2024,BEV,530.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2024,PHEV,8.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2024,LPG,542.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2024,CNG,16.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2024,LNG,1.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2025,Category,2025.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2025,BEV,861.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2025,PHEV,46.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2025,LPG,484.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2025,CNG,15.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2025,LNG,1.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2026,0.0 | Category,2026.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2026,0.0 | BEV,909.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2026,0.0 | PHEV,56.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2026,0.0 | LPG,484.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2026,0.0 | CNG,15.0
+Lithuania,fleet,10,LITHUANIA_AF_Fleet_20260628_192311_export.csv,2026,0.0 | LNG,1.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2008,Category,2008.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2009,Category,2009.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2010,Category,2010.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2011,Category,2011.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2012,Category,2012.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2013,Category,2013.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2014,Category,2014.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2014,Light electric vehicles,31.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2015,Category,2015.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2015,Light electric vehicles,104.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2016,Category,2016.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2016,Light electric vehicles,210.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2017,Category,2017.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2017,Light electric vehicles,444.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2018,Category,2018.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2018,Light electric vehicles,869.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2019,Category,2019.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2019,Light electric vehicles,885.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2020,Category,2020.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2020,Light electric vehicles,1298.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2021,Category,2021.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2021,Light electric vehicles,1631.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2022,Category,2022.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2022,Light electric vehicles,2034.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2023,Category,2023.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2023,Light electric vehicles,2632.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2024,Category,2024.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2024,Light electric vehicles,3526.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2025,Category,2025.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2025,Light electric vehicles,4296.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2026,Category,2026.0
+Lithuania,fleet,30,LITHUANIA_AF_Fleet_Electric_fleet_Light_Vehicles_L_20260628_192915_export.csv,2026,Light electric vehicles,4496.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2008,Category,2008.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2008,LPG,212000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2008,CNG,40.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2009,Category,2009.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2009,LPG,200000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2010,Category,2010.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2010,LPG,190000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2010,CNG,10.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2011,Category,2011.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2011,LPG,180000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2012,Category,2012.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2012,LPG,170000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2012,CNG,75.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2013,Category,2013.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2013,BEV,2.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2013,PHEV,4.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2013,LPG,160000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2013,CNG,80.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2014,Category,2014.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2014,BEV,70.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2014,PHEV,14.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2014,LPG,150000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2014,CNG,28.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2015,Category,2015.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2015,BEV,169.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2015,PHEV,28.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2015,LPG,140000.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2015,CNG,38.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2016,Category,2016.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2016,BEV,358.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2016,PHEV,44.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2016,LPG,117771.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2016,CNG,50.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2017,Category,2017.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2017,BEV,619.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2017,PHEV,241.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2017,LPG,111372.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2017,CNG,75.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2018,Category,2018.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2018,BEV,965.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2018,PHEV,671.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2018,LPG,108362.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2018,CNG,100.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2019,Category,2019.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2019,BEV,1395.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2019,PHEV,1172.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2019,LPG,102944.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2019,CNG,100.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2020,Category,2020.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2020,BEV,2475.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2020,PHEV,1951.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2020,LPG,97797.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2020,CNG,181.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2021,Category,2021.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2021,BEV,4831.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2021,PHEV,3206.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2021,LPG,92907.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2021,CNG,257.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2022,Category,2022.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2022,BEV,7305.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2022,PHEV,4942.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2022,H2,1.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2022,LPG,102984.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2022,CNG,861.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2022,LNG,58.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2023,Category,2023.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2023,BEV,11424.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2023,PHEV,7530.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2023,H2,1.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2023,LPG,98931.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2023,CNG,784.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2023,LNG,45.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2024,Category,2024.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2024,BEV,15983.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2024,PHEV,12291.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2024,H2,1.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2024,LPG,97875.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2024,CNG,1127.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2024,LNG,45.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2025,Category,2025.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2025,BEV,19876.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2025,PHEV,17272.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2025,H2,1.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2025,LPG,96322.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2025,CNG,1496.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2025,LNG,44.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2026,Category,2026.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2026,BEV,20634.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2026,PHEV,18434.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2026,H2,1.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2026,LPG,96322.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2026,CNG,1496.0
+Lithuania,fleet,20,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,2026,LNG,44.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2020,Category,2020.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2020,Slow DC recharging point (P < 50kW),42.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2020,Fast DC recharging point (50kW ≤ P < 150kW),4.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2020,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),1.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2020,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),6.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2021,Category,2021.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2021,Slow DC recharging point (P < 50kW),42.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2021,Fast DC recharging point (50kW ≤ P < 150kW),5.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2021,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),3.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2021,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),6.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2022,Category,2022.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2022,Slow DC recharging point (P < 50kW),42.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2022,Fast DC recharging point (50kW ≤ P < 150kW),3.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2022,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),6.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2022,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),6.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2023,Category,2023.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2023,Slow DC recharging point (P < 50kW),39.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2023,Fast DC recharging point (50kW ≤ P < 150kW),154.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2023,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),61.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2023,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),20.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2024,Category,2024.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2024,Slow DC recharging point (P < 50kW),285.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2024,Fast DC recharging point (50kW ≤ P < 150kW),433.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2024,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),501.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2024,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),21.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2025,Category,2025.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2025,Slow DC recharging point (P < 50kW),411.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2025,Fast DC recharging point (50kW ≤ P < 150kW),585.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2025,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),913.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2025,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),60.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2026,Category,2026.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2026,Slow DC recharging point (P < 50kW),411.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2026,Fast DC recharging point (50kW ≤ P < 150kW),813.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2026,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),1315.0
+Lithuania,charging_dc,20,LITHUANIA_DC_recharging_points_20260628_193148_export.csv,2026,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),114.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,AC,-1.47
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,DC,-46.15
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,AC,4.48
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,DC,7.14
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,AC,0.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,DC,13.33
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,AC,0.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2020,DC,3.92
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,AC,1.43
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,DC,-1.89
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,AC,0.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,DC,3.85
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,AC,0.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,DC,5.56
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,AC,0.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2021,DC,-1.75
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,AC,-5.63
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,DC,-3.57
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,AC,0.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,DC,0.0
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,AC,408.96
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,DC,1.85
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,AC,8.8
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2022,DC,3.64
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,AC,7.01
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,DC,-49.12
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,AC,107.56
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,DC,568.97
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,AC,4.49
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,DC,12.89
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,AC,20.67
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2023,DC,25.11
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,AC,146.97
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,DC,75.55
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,AC,-56.47
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,DC,10.4
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,AC,22.92
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,DC,59.89
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,AC,24.33
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2024,DC,46.05
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2025,AC,7.32
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2025,DC,21.21
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2025,AC,16.7
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2025,DC,13.97
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2025,AC,18.52
+Lithuania,charging_total,10,LITHUANIA_Growth_of_recharging_points_2020-_20260628_193120_export.csv,2025,DC,5.66
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,AC,67.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,DC,42.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,AC,70.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,DC,45.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,AC,70.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,DC,51.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,AC,70.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2020,DC,53.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,AC,71.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,DC,52.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,AC,71.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,DC,54.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,AC,71.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,DC,57.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,AC,71.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2021,DC,56.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,AC,67.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,DC,54.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,AC,67.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,DC,54.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,AC,341.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,DC,55.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,AC,371.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2022,DC,57.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,AC,397.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,DC,29.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,AC,824.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,DC,194.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,AC,861.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,DC,219.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,AC,1039.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2023,DC,274.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,AC,2566.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,DC,481.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,AC,1117.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,DC,531.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,AC,1373.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,DC,849.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,AC,1707.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2024,DC,1240.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,AC,1832.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,DC,1503.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,AC,2138.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,DC,1713.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,AC,2534.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,DC,1810.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,AC,2744.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2025,DC,1969.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2026,AC,4192.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2026,DC,2263.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2026,AC,4495.0
+Lithuania,charging_total,10,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,2026,DC,2653.0

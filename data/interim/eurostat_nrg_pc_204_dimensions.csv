@@ -1,0 +1,19 @@
+﻿dataset_code,dimension_id,dimension_size,category_code,category_label,position
+nrg_pc_204,freq,1,S,"Half-yearly, semesterly",0
+nrg_pc_204,siec,1,E7000,Electricity,0
+nrg_pc_204,nrg_cons,6,TOT_KWH,Consumption of kWh - all bands,0
+nrg_pc_204,nrg_cons,6,KWH_LT1000,Consumption less than 1 000 kWh - band DA,1
+nrg_pc_204,nrg_cons,6,KWH1000-2499,Consumption from 1 000 kWh to 2 499 kWh - band DB,2
+nrg_pc_204,nrg_cons,6,KWH2500-4999,Consumption from 2 500 kWh to 4 999 kWh - band DC,3
+nrg_pc_204,nrg_cons,6,KWH5000-14999,Consumption from 5 000 kWh to 14 999 kWh - band DD,4
+nrg_pc_204,nrg_cons,6,KWH_GE15000,Consumption for 15 000 kWh or over - band DE,5
+nrg_pc_204,unit,1,KWH,Kilowatt-hour,0
+nrg_pc_204,tax,3,X_TAX,Excluding taxes and levies,0
+nrg_pc_204,tax,3,X_VAT,Excluding VAT and other recoverable taxes and levies,1
+nrg_pc_204,tax,3,I_TAX,All taxes and levies included,2
+nrg_pc_204,currency,3,EUR,Euro,0
+nrg_pc_204,currency,3,PPS,Purchasing Power Standard,1
+nrg_pc_204,currency,3,NAC,National currency,2
+nrg_pc_204,geo,1,LV,Latvia,0
+nrg_pc_204,time,2,2024-S1,2024-S1,0
+nrg_pc_204,time,2,2024-S2,2024-S2,1

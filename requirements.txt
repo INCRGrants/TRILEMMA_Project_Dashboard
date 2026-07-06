@@ -1,0 +1,10 @@
+pandas
+numpy
+streamlit
+plotly
+openpyxl
+entsoe-py
+pyyaml
+requests
+python-dateutil
+pytz

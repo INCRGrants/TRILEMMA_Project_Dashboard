@@ -1,0 +1,18 @@
+﻿dataset_code,dimension_id,dimension_size,category_code,category_label,position
+nrg_pc_202,freq,1,S,"Half-yearly, semesterly",0
+nrg_pc_202,siec,1,G3000,Natural gas,0
+nrg_pc_202,nrg_cons,4,TOT_GJ,Consumption of GJ - all bands,0
+nrg_pc_202,nrg_cons,4,GJ_LT20,Consumption less than 20 GJ - band D1,1
+nrg_pc_202,nrg_cons,4,GJ20-199,Consumption from 20 GJ to 199 GJ - band D2,2
+nrg_pc_202,nrg_cons,4,GJ_GE200,Consumption 200 GJ or over - band D3,3
+nrg_pc_202,unit,2,KWH,Kilowatt-hour,0
+nrg_pc_202,unit,2,GJ_GCV,Gigajoule (gross calorific value - GCV),1
+nrg_pc_202,tax,3,X_TAX,Excluding taxes and levies,0
+nrg_pc_202,tax,3,X_VAT,Excluding VAT and other recoverable taxes and levies,1
+nrg_pc_202,tax,3,I_TAX,All taxes and levies included,2
+nrg_pc_202,currency,3,EUR,Euro,0
+nrg_pc_202,currency,3,PPS,Purchasing Power Standard,1
+nrg_pc_202,currency,3,NAC,National currency,2
+nrg_pc_202,geo,1,LV,Latvia,0
+nrg_pc_202,time,2,2024-S1,2024-S1,0
+nrg_pc_202,time,2,2024-S2,2024-S2,1

@@ -1,0 +1,11 @@
+{
+  "exported_at_utc": "2026-06-28T19:39:07.186989+00:00",
+  "scenario": "base",
+  "file_count": 4,
+  "files": {
+    "indicator_scores": "C:\\Users\\rober\\PycharmProjects\\TRILEMMA_Project\\data\\outputs\\indicator_scores.csv",
+    "dimension_scores": "C:\\Users\\rober\\PycharmProjects\\TRILEMMA_Project\\data\\outputs\\dimension_scores.csv",
+    "overall_trilemma_index": "C:\\Users\\rober\\PycharmProjects\\TRILEMMA_Project\\data\\outputs\\overall_trilemma_index.csv",
+    "data_quality_summary": "C:\\Users\\rober\\PycharmProjects\\TRILEMMA_Project\\data\\outputs\\data_quality_summary.csv"
+  }
+}

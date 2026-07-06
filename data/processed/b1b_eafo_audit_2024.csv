@@ -1,0 +1,10 @@
+﻿country,year,file_role,source_file,status,rows,columns,selected_period,selected_bev,selected_phev,selected_ac,selected_dc,selected_total,note
+Estonia,2024,fleet_m1,ESTONIA_AF_Fleet_M1_20260628_193732_export.csv,OK,19,Category|BEV|PHEV|H2|LPG|CNG|LNG,2024,5743.0,2099.0,,,7842.0,BEV+PHEV M1 fleet
+Estonia,2024,fleet_n1_or_light_commercial,ESTONIA_AF_Fleet_20260628_195844_export.csv,OK,19,Category|BEV|PHEV|H2|LPG|CNG|LNG,2024,244.0,0.0,,,244.0,BEV+PHEV N1/light commercial fleet export; filename is AF_Fleet without M1
+Estonia,2024,recharging_points_total,ESTONIA_Recharging_points_2020-_20260628_200145_export.csv,OK,28,Category|AC|DC,2024 Q4,,,575.0,476.0,1051.0,Public recharging points = AC + DC; prefer Q4 for completed annual value
+Latvia,2024,fleet_m1,LATVIA_AF_Fleet_M1_20260628_185511_export.csv,OK,19,Category|BEV|PHEV|H2|LPG|CNG|LNG,2024,9410.0,1390.0,,,10800.0,BEV+PHEV M1 fleet
+Latvia,2024,fleet_n1_or_light_commercial,LATVIA_AF_Fleet_20260628_190105_export.csv,OK,19,Category|BEV|PHEV|H2|LPG|CNG|LNG,2024,274.0,1.0,,,275.0,BEV+PHEV N1/light commercial fleet export; filename is AF_Fleet without M1
+Latvia,2024,recharging_points_total,LATVIA_Recharging_points_2020-_20260628_190308_export.csv,OK,28,Category|AC|DC,2024 Q4,,,676.0,481.0,1157.0,Public recharging points = AC + DC; prefer Q4 for completed annual value
+Lithuania,2024,fleet_m1,LITHUANIA_AF_Fleet_M1_20260628_191903_export.csv,OK,19,Category|BEV|PHEV|H2|LPG|CNG|LNG,2024,15983.0,12291.0,,,28274.0,BEV+PHEV M1 fleet
+Lithuania,2024,fleet_n1_or_light_commercial,LITHUANIA_AF_Fleet_20260628_192311_export.csv,OK,19,Category|BEV|PHEV|H2|LPG|CNG|LNG,2024,530.0,8.0,,,538.0,BEV+PHEV N1/light commercial fleet export; filename is AF_Fleet without M1
+Lithuania,2024,recharging_points_total,LITHUANIA_Recharging_points_2020-_20260628_193051_export.csv,OK,28,Category|AC|DC,2024 Q4,,,1707.0,1240.0,2947.0,Public recharging points = AC + DC; prefer Q4 for completed annual value
